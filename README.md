@@ -30,7 +30,7 @@ Scope and boundaries
 
 What’s in the repository
 
-This README is currently the only file. Over time the repository will adopt a clear, research-oriented structure. Expected top-level items include:
+The repository is in its foundation phase. Governance files and initial directory documentation are now present. The following areas describe the intended research structure; their presence does not imply completed studies or validated results:
 
 - docs/ — Literature reviews, methods, ethics documentation, and design notes.
 - research/ — Protocols, templates, pre-registrations, and sanitized public artifacts.
@@ -43,12 +43,13 @@ This README is currently the only file. Over time the repository will adopt a cl
 Getting started
 
 - Read this README to understand project scope and principles.
-- When available, read docs/ for research methods, ethics, and reproducibility guidance.
-- If you want to contribute, open an issue describing your proposal. CONTRIBUTING.md and governance files will be added as part of the repository foundation.
+- Explore the initial documentation in [docs/](docs/), [research/](research/), [references/](references/), and [roadmap/](roadmap/).
+- Read [CONTRIBUTING.md](CONTRIBUTING.md), [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md), and [SECURITY.md](SECURITY.md) before contributing.
+- If you want to contribute, open an issue describing your proposal.
 
 Licensing
 
-- All documentation and non-code content in this repository is licensed under Creative Commons Attribution 4.0 International (CC BY 4.0). See LICENSE for the full text when it is added.
+- All documentation and non-code content in this repository is licensed under Creative Commons Attribution 4.0 International (CC BY 4.0). See [LICENSE](LICENSE) for the full text.
 - Code (if any) will be licensed explicitly where included.
 
 Research ethics and data handling
@@ -60,8 +61,8 @@ Research ethics and data handling
 Governance and contribution model
 
 - Maintainer: ALi8744 (Ali Nasser Al‑Essa).
-- The repository will adopt standard governance files (CONTRIBUTING.md, CODE_OF_CONDUCT.md, and a clear license) during the foundation phase.
-- There are no current collaborators. Contributions will be welcomed via issues and pull requests once governance files are in place.
+- The repository includes standard governance files (CONTRIBUTING.md, CODE_OF_CONDUCT.md, SECURITY.md, and LICENSE), along with CITATION.cff.
+- There are no current collaborators. Contributions are welcomed via issues and pull requests in accordance with the contribution guidelines.
 
 Roadmap (high-level)
 
